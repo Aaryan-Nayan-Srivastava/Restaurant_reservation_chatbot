@@ -1,0 +1,10 @@
+{
+  "hours": {
+    "open": "18:00",
+    "close": "22:00"
+  },
+  "rules": [
+    "15-minute grace period",
+    "Late cancellation may incur fee"
+  ]
+}

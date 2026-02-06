@@ -1,0 +1,26 @@
+{
+  "reservations": [
+    {
+      "date": "2026-02-05",
+      "time": "19:00",
+      "people": 4,
+      "table": 4,
+      "status": "CONFIRMED"
+    },
+    {
+      "date": "2026-02-05",
+      "time": "19:00",
+      "people": 4,
+      "table": 6,
+      "status": "CONFIRMED"
+    },
+    {
+      "reservation_id": "R1770396249",
+      "date": "2026-02-05",
+      "time": "18:00",
+      "people": 2,
+      "table": 2,
+      "status": "CONFIRMED"
+    }
+  ]
+}
